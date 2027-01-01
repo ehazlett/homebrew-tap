@@ -1,6 +1,6 @@
 cask "ward" do
-  version "1.1.5"
-  sha256 "23e52e5ce980bfba6c7ea0a1be6288e64411834531b6208179aeddb2ff8b2e9a"
+  version "1.2.0"
+  sha256 "1ce6edf56b4a15e55e069cc589dcc56a25f2d0033f476de8614ebe7d0f9362e6"
 
   url "https://github.com/ehazlett/ward/releases/download/v#{version}/Ward-#{version}.zip"
   name "Ward"
@@ -20,7 +20,7 @@ cask "ward" do
     To start Ward now and at each login:
       ward install
 
-    After an upgrade the new version starts by itself, once Ward is locked.
+    After an upgrade the new version starts by itself, once nothing is unlocked or approved.
     Before removing this cask, run:
       ward uninstall
   EOS

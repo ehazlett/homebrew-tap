@@ -1,6 +1,6 @@
 cask "ward" do
-  version "1.4.0"
-  sha256 "cd83507c9d4fef9ead1d16e6bdca8a06b9652c6e0ff16ca8e41bcac996bd3de2"
+  version "1.5.0"
+  sha256 "1418133830ad90b41b04835a1d994bdc45da73e64ae2edd6e751de618637134e"
 
   url "https://github.com/ehazlett/ward/releases/download/v#{version}/Ward-#{version}.zip"
   name "Ward"
